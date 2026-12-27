@@ -2,6 +2,8 @@
 
 Share an editable D3 curve between two Angular tabs.
 
+**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+
 ![Shared signal running in Chromium](preview.png)
 
 Open a second tab and drag the slider. Both curves follow the last point. The supplied series starts at 5, peaks at 21 and ends at 11.

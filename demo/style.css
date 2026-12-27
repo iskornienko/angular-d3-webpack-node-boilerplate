@@ -1,7 +1,7 @@
 :root {
-  --paper: #f7f4ec;
-  --ink: #172633;
-  --accent: #aa281e;
+  --paper: #ffffff;
+  --ink: #182544;
+  --accent: #bd0044;
 }
 * {
   box-sizing: border-box;
@@ -128,4 +128,14 @@ article:first-child {
   canvas {
     min-height: 190px;
   }
+}
+h1 {
+  font-size: clamp(42px, 6vw, 76px);
+}
+signal-chart svg {
+  background: #f4f8ff;
+  border-block: 1px solid #ccd9ed;
+}
+#tools button {
+  margin-left: auto;
 }
