@@ -6,7 +6,7 @@ Share an editable D3 curve between two Angular tabs.
 
 [![The final point moves as the slider changes the D3 curve.](preview.gif)](https://iskornienko.github.io/angular-d3-webpack-node-boilerplate/)
 
-**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+> **Just for fun** · I created this repo on July 29, 2017, before I used generative AI. I gave it a quick AI-assisted cleanup for fun, without checking whether the idea is still relevant or useful. Treat it as a playground.
 
 Open a second tab and drag the slider. Both curves follow the last point. The supplied series starts at 5, peaks at 21 and ends at 11.
 
